@@ -9,4 +9,5 @@ RTP transmitter should provide the next features:
 6. Be able to detect MTU automatically
 7. Be able to perform secure transmission
 8. Be able to perform ordered and unordered transmission
-9. Be faster than TCP
+9. Be able to take advantage of multiple network interfaces
+10. Be faster than TCP (at least when packets drop)
